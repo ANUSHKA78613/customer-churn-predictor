@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+7590-VHVEG,Female,0,Yes,No,1,No,DSL,Month-to-month,Yes,Electronic check,29.85,29.85,No
+5575-GNVDE,Male,0,No,No,34,Yes,DSL,One year,No,Mailed check,56.95,1889.50,No
+3668-QPYBK,Male,0,No,No,2,Yes,DSL,Month-to-month,Yes,Mailed check,53.85,108.15,Yes
+7795-CFOCW,Male,0,No,No,45,No,Fiber optic,One year,No,Bank transfer (automatic),42.30,1840.75,No
+9237-HQITU,Female,0,No,No,2,Yes,Fiber optic,Month-to-month,Yes,Electronic check,70.70,151.65,Yes
+9305-CDSKC,Female,0,Yes,No,8,Yes,Fiber optic,Month-to-month,Yes,Electronic check,99.65,820.50,Yes
+9306-JKASH,Male,1,No,No,72,Yes,DSL,Two year,No,Credit card (automatic),29.60,2110.15,No
+7890-JHKDS,Male,0,Yes,Yes,15,Yes,DSL,Month-to-month,Yes,Electronic check,60.00,900.50,Yes
+6578-LKJHG,Female,0,No,Yes,60,Yes,Fiber optic,Two year,No,Mailed check,89.10,5346.40,No
+4590-ASDGH,Female,1,Yes,No,5,Yes,Fiber optic,Month-to-month,Yes,Electronic check,75.20,350.60,Yes
